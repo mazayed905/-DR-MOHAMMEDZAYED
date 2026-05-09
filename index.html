@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>د. محمد عبد الحميد فهمي زايد | الموقع الشخصي</title>
+  <meta name="description" content="الموقع الأكاديمي لد. محمد عبد الحميد فهمي زايد، أستاذ مشارك بكلية التربية في جامعة الملك فيصل، متخصص في علوم الرياضة والتربية البدنية والجمباز والرياضة المعدلة لذوي الإعاقة.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Changa:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #132a42;
+      --muted: #60778d;
+      --line: rgba(81, 154, 198, .24);
+      --paper: rgba(255,255,255,.84);
+      --soft: #e9f8ff;
+      --navy: #0a4270;
+      --teal: #0e9fbd;
+      --gold: #f0b64b;
+      --plum: #536dfe;
+      --green: #1d9f78;
+      --sky: #4db7e8;
+      --pale: #f7fcff;
+      --shadow: 0 22px 60px rgba(30, 119, 181, .16);
+      --radius: 8px;
+      --font-body: "IBM Plex Sans Arabic", Tahoma, Arial, sans-serif;
+      --font-heading: "Changa", Tahoma, Arial, sans-serif;
+      --font-sub: "Tajawal", Tahoma, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      color: var(--ink);
+      background:
+        linear-gradient(135deg, rgba(255,255,255,.82), rgba(210,242,255,.62)),
+        radial-gradient(circle at 15% 8%, rgba(77,183,232,.34), transparent 30%),
+        radial-gradient(circle at 85% 18%, rgba(83,109,254,.16), transparent 28%),
+        linear-gradient(180deg, #e8f8ff 0%, #f7fcff 38%, #dff4ff 100%);
+      line-height: 1.85;
+    }
+    body:before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(10,66,112,.055) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(10,66,112,.045) 1px, transparent 1px);
+      background-size: 34px 34px;
+      mask-image: linear-gradient(to bottom, #000, transparent 82%);
+    }
+
+    a { color: inherit; }
+    .wrap { width: min(1180px, 92vw); margin: auto; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(239, 250, 255, .88);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 10px 34px rgba(10,66,112,.08);
+    }
+    .topbar .wrap {
+      min-height: 72px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 18px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      justify-self: center;
+      font-family: var(--font-heading);
+      font-weight: 800;
+      color: var(--navy);
+      text-decoration: none;
+      white-space: nowrap;
+      font-size: .98rem;
+      text-align: center;
+      grid-column: 2;
+    }
+    .brandMark {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, var(--navy), var(--sky));
+      color: #fff;
+      letter-spacing: 0;
+      box-shadow: 0 10px 26px rgba(77,183,232,.32);
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      color: #34485a;
+      font-family: var(--font-sub);
+      font-size: .88rem;
+      grid-column: 3;
+      justify-content: end;
+    }
+    nav a {
+      padding: 8px 10px;
+      border-radius: var(--radius);
+      text-decoration: none;
+    }
+    nav a:hover, nav a:focus {
+      background: #e9f3f5;
+      outline: 0;
+    }
+
+    .hero {
+      background:
+        linear-gradient(115deg, rgba(9, 68, 113, .93), rgba(17, 157, 190, .76) 58%, rgba(239, 251, 255, .28)),
+        url("assets/profile.jpeg") center 20% / cover;
+      color: #fff;
+    }
+    .hero .wrap {
+      min-height: calc(100vh - 72px);
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(280px, .72fr);
+      gap: 44px;
+      align-items: center;
+      padding: 54px 0 42px;
+    }
+    .heroText {
+      max-width: 820px;
+      text-align: center;
+      justify-self: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border: 1px solid rgba(255,255,255,.28);
+      border-radius: 999px;
+      background: rgba(255,255,255,.11);
+      color: #f8e3b8;
+      font-size: .9rem;
+      font-family: var(--font-sub);
+      font-weight: 800;
+    }
+    h1 {
+      margin: 18px 0 14px;
+      font-family: var(--font-heading);
+      font-size: clamp(1.9rem, 4.2vw, 3.6rem);
+      line-height: 1.12;
+      letter-spacing: 0;
+      text-align: center;
+      text-shadow: 0 12px 34px rgba(0,0,0,.28);
+    }
+    .lead {
+      margin: 0;
+      max-width: 760px;
+      color: #e7f3f5;
+      font-size: clamp(1.03rem, 1.7vw, 1.25rem);
+      margin-inline: auto;
+    }
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+      justify-content: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 16px;
+      border: 1px solid rgba(255,255,255,.34);
+      border-radius: var(--radius);
+      color: #fff;
+      background: rgba(255,255,255,.1);
+      text-decoration: none;
+      font-weight: 800;
+      font-family: var(--font-sub);
+      transition: transform .2s, background .2s, box-shadow .2s;
+    }
+    .btn:hover, .btn:focus {
+      transform: translateY(-2px);
+      background: rgba(255,255,255,.17);
+      outline: 0;
+    }
+    .btn.primary {
+      color: #102638;
+      background: #f5c56b;
+      border-color: #f5c56b;
+      box-shadow: 0 12px 28px rgba(0,0,0,.22);
+    }
+    .portraitPanel {
+      align-self: end;
+      background: rgba(255,255,255,.95);
+      color: var(--ink);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255,255,255,.6);
+    }
+    .portraitPanel img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: center 15%;
+      background: #fff;
+    }
+    .portraitCaption {
+      padding: 18px 20px;
+      border-top: 5px solid var(--gold);
+    }
+    .portraitCaption b { display: block; color: var(--navy); font-size: 1.06rem; }
+    .portraitCaption span { color: var(--muted); font-size: .94rem; }
+
+    section { padding: 58px 0; }
+    .sectionHead {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 20px;
+      margin-bottom: 20px;
+      position: relative;
+      padding: 18px 20px;
+      border: 1px solid rgba(255,255,255,.76);
+      border-radius: 18px;
+      background:
+        linear-gradient(135deg, rgba(255,255,255,.9), rgba(210,244,255,.7)),
+        linear-gradient(90deg, rgba(77,183,232,.18), rgba(83,109,254,.1));
+      box-shadow: 0 18px 44px rgba(30,119,181,.12);
+      overflow: hidden;
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+      cursor: pointer;
+    }
+    .sectionHead:before {
+      content: "";
+      position: absolute;
+      inset-inline-start: -45px;
+      top: -70px;
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(77,183,232,.38), transparent 64%);
+    }
+    .sectionHead:after {
+      content: "−";
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--navy), var(--sky));
+      color: #fff;
+      font-family: var(--font-heading);
+      box-shadow: 0 10px 28px rgba(77,183,232,.32);
+    }
+    .sectionHead:hover, .sectionHead:focus-within {
+      transform: translateY(-2px);
+      border-color: rgba(77,183,232,.62);
+      box-shadow: 0 0 0 4px rgba(77,183,232,.13), 0 22px 60px rgba(30,119,181,.2);
+    }
+    .is-collapsed .sectionHead:after { content: "+"; }
+    .sectionHead h2 {
+      margin: 0;
+      position: relative;
+      color: var(--navy);
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: clamp(1.28rem, 2.4vw, 1.9rem);
+      line-height: 1.35;
+    }
+    .sectionHead p {
+      margin: 0;
+      position: relative;
+      max-width: 650px;
+      color: var(--muted);
+      font-family: var(--font-sub);
+      font-weight: 700;
+    }
+    .sectionBody {
+      transition: opacity .22s ease, transform .22s ease;
+    }
+    .is-collapsed .sectionBody {
+      display: none;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: -52px;
+      position: relative;
+      z-index: 3;
+    }
+    .metric {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(12px);
+    }
+    .metric b {
+      display: block;
+      color: var(--teal);
+      font-size: 2rem;
+      line-height: 1.1;
+    }
+    .metric span { color: var(--muted); font-size: .94rem; }
+
+    .focusGrid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 16px;
+    }
+    .focus {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      min-height: 210px;
+    }
+    .focus i {
+      display: block;
+      width: 42px;
+      height: 5px;
+      border-radius: 99px;
+      margin-bottom: 16px;
+      background: var(--teal);
+    }
+    .focus:nth-child(2) i { background: var(--gold); }
+    .focus:nth-child(3) i { background: var(--plum); }
+    .focus h3 { margin: 0 0 8px; color: var(--navy); }
+    .focus p { margin: 0; color: var(--muted); }
+
+    .bioGrid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 16px;
+      align-items: start;
+    }
+    .bioCard, .listCard, .paperCard {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: 0 10px 28px rgba(18,52,77,.07);
+      backdrop-filter: blur(14px);
+    }
+    .bioCard h3, .listCard h3, .paperCard h3 {
+      margin: 0 0 10px;
+      color: var(--navy);
+      font-family: var(--font-sub);
+      font-weight: 800;
+      line-height: 1.45;
+      transition: color .2s ease, text-shadow .2s ease;
+    }
+    .bioCard h3:hover, .listCard h3:hover, .paperCard h3:hover {
+      color: var(--teal);
+      text-shadow: 0 0 18px rgba(77,183,232,.4);
+    }
+    .bioCard p, .listCard p, .paperCard p { margin: 0; color: var(--muted); }
+    .infoGrid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .infoItem {
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #f8fbfc;
+    }
+    .infoItem span {
+      display: block;
+      color: var(--muted);
+      font-size: .82rem;
+      margin-bottom: 2px;
+    }
+    .infoItem b {
+      color: var(--navy);
+      font-size: .95rem;
+      overflow-wrap: anywhere;
+    }
+    .band { background: #fff; border-block: 1px solid var(--line); }
+    .band, .reportBand {
+      background:
+        linear-gradient(135deg, rgba(255,255,255,.74), rgba(221,246,255,.58));
+    }
+    .cardsGrid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .listCard ul {
+      margin: 10px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 9px;
+    }
+    .listCard li {
+      padding: 10px 12px;
+      border-radius: var(--radius);
+      background: #f8fbfc;
+      border: 1px solid var(--line);
+      color: #2f4050;
+    }
+    .tagRow {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .miniTag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 28px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #eef6f7;
+      color: var(--teal);
+      border: 1px solid #cde3e7;
+      font-size: .82rem;
+      font-weight: 800;
+    }
+    .paperGrid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .paperCard {
+      min-height: 230px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .paperMeta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 2px;
+    }
+    .paperMeta span {
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #eef2f5;
+      color: #516171;
+      font-size: .78rem;
+      font-weight: 800;
+    }
+    .paperMeta .rank { background: #e7f5ef; color: var(--green); }
+    .paperMeta .q2 { background: #e8f4f6; color: var(--teal); }
+    .paperMeta .scopus { background: #f0eaf5; color: var(--plum); }
+    .paperCard a { color: var(--teal); font-weight: 800; text-decoration: none; margin-top: auto; }
+    main > section:not(.hero):not(.contact) .btn {
+      color: var(--navy);
+      border-color: var(--line);
+      background: #fff;
+      box-shadow: none;
+    }
+    main > section:not(.hero):not(.contact) .btn.primary {
+      color: #fff;
+      background: var(--navy);
+      border-color: var(--navy);
+    }
+
+    .reportBand {
+      background: #fff;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .reportShell {
+      display: grid;
+      grid-template-columns: .9fr 1.3fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+    .reportIntro {
+      padding: 26px;
+      border-radius: var(--radius);
+      background: var(--navy);
+      color: #fff;
+    }
+    .reportIntro h2 { margin: 0 0 10px; line-height: 1.35; }
+    .reportIntro p { margin: 0 0 18px; color: #dcebf2; }
+    .researchList {
+      display: grid;
+      gap: 10px;
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .researchList li {
+      padding: 10px 12px;
+      border: 1px solid rgba(255,255,255,.18);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.08);
+    }
+    .reportFrame {
+      min-height: 650px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      background: #07111f;
+    }
+    .reportFrame iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 650px;
+      display: block;
+      border: 0;
+      background: #07111f;
+    }
+
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .step {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--paper);
+      padding: 20px;
+    }
+    .step strong { display: block; color: var(--green); margin-bottom: 6px; }
+    .step p { margin: 0; color: var(--muted); }
+
+    .contact {
+      background: linear-gradient(135deg, #07365d, #0e9fbd);
+      color: #fff;
+      padding: 38px 0;
+    }
+    .contact .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .contact h2 { margin: 0; font-size: 1.55rem; }
+    .contact p { margin: 4px 0 0; color: #dcebf2; }
+    footer {
+      padding: 20px 0;
+      color: var(--muted);
+      text-align: center;
+      font-size: .92rem;
+      background: #fff;
+    }
+
+    @media (max-width: 920px) {
+      .hero .wrap, .reportShell, .bioGrid { grid-template-columns: 1fr; }
+      .portraitPanel { max-width: 420px; margin-inline: auto; }
+      .metrics, .focusGrid, .timeline, .cardsGrid, .paperGrid { grid-template-columns: repeat(2, 1fr); }
+      .sectionHead { display: block; }
+      .sectionHead p { margin-top: 6px; }
+      .sectionHead:after { position: absolute; inset-inline-end: 16px; top: 16px; }
+      .topbar .wrap { grid-template-columns: 1fr; }
+      .brand, nav { grid-column: auto; justify-self: center; justify-content: center; }
+    }
+    @media (max-width: 640px) {
+      .topbar .wrap { align-items: flex-start; padding: 12px 0; }
+      nav { width: 100%; }
+      .hero .wrap { min-height: auto; padding-top: 38px; }
+      .metrics, .focusGrid, .timeline, .cardsGrid, .paperGrid, .infoGrid { grid-template-columns: 1fr; }
+      .metrics { margin-top: 0; padding-top: 18px; }
+      .reportFrame, .reportFrame iframe { min-height: 560px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#home" aria-label="الصفحة الرئيسية">
+        <span class="brandMark">دز</span>
+        <span>د. محمد زايد</span>
+      </a>
+      <nav aria-label="روابط الموقع">
+        <a href="#about">نبذة</a>
+        <a href="#education">المؤهلات</a>
+        <a href="#positions">المناصب</a>
+        <a href="#research">الأبحاث</a>
+        <a href="#teaching">التدريس</a>
+        <a href="#conferences">المؤتمرات</a>
+        <a href="#report">التقرير البحثي</a>
+        <a href="promotions-rules.html">قواعد الترقيات</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-label="مقدمة الموقع">
+      <div class="wrap">
+        <div class="heroText">
+          <span class="eyebrow">أستاذ مشارك — جامعة الملك فيصل</span>
+          <h1>د. محمد عبد الحميد فهمي زايد</h1>
+          <p class="lead">متخصص في علوم الرياضة والتربية البدنية والجمباز والرياضة المعدلة لذوي الإعاقة. يعمل بعمادة شؤون الطلاب في جامعة الملك فيصل، وله خبرة أكاديمية وبحثية تمتد لأكثر من عشرين عامًا في التدريس، الإرشاد الأكاديمي، الجودة، والبحث العلمي.</p>
+          <div class="actions">
+            <a class="btn primary" href="#research">الأبحاث العلمية</a>
+            <a class="btn" href="#report">استعراض تقرير الترقية</a>
+            <a class="btn" href="promotions-rules.html">قواعد الترقيات الجديدة</a>
+            <a class="btn" href="#contact">تواصل معي</a>
+          </div>
+        </div>
+        <aside class="portraitPanel" aria-label="صورة شخصية">
+          <img src="assets/profile.jpeg" alt="د. محمد عبد الحميد فهمي زايد">
+          <div class="portraitCaption">
+            <b>أستاذ مشارك — كلية التربية</b>
+            <span>جامعة الملك فيصل، المملكة العربية السعودية.</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="wrap metrics" aria-label="مؤشرات سريعة">
+      <div class="metric"><b>20+</b><span>سنة خبرة أكاديمية وتدريسية</span></div>
+      <div class="metric"><b>193+</b><span>دورة تدريبية مُنجزة حتى 2022</span></div>
+      <div class="metric"><b>Q1/Q2</b><span>أبحاث منشورة في مجلات مصنفة</span></div>
+      <div class="metric"><b>127</b><span>اقتباسًا مذكورًا في ملف الأبحاث المنشور</span></div>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="sectionHead">
+          <h2>السيرة الذاتية</h2>
+          <p>بيانات الموقع المنشور تم دمجها هنا في صفحة أكثر هدوءًا وتنظيمًا، مع إبقاء الصورة الشخصية وتقرير أبحاث الترقية داخل التجربة نفسها.</p>
+        </div>
+        <div class="bioGrid">
+          <article class="bioCard">
+            <h3>د. محمد عبد الحميد فهمي زايد</h3>
+            <p>أستاذ مشارك متخصص في علوم الرياضة والتربية البدنية والجمباز، يعمل حاليًا بعمادة شؤون الطلاب في جامعة الملك فيصل بالمملكة العربية السعودية. تشمل خبراته التربية البدنية، التدريب الرياضي، علم النفس الرياضي، الجودة، والإرشاد الأكاديمي.</p>
+            <div class="tagRow">
+              <span class="miniTag">علوم الرياضة</span>
+              <span class="miniTag">التربية البدنية</span>
+              <span class="miniTag">الجمباز</span>
+              <span class="miniTag">ذوو الإعاقة</span>
+              <span class="miniTag">الجودة والإرشاد</span>
+            </div>
+          </article>
+          <aside class="bioCard">
+            <h3>بيانات أساسية</h3>
+            <div class="infoGrid">
+              <div class="infoItem"><span>جهة العمل</span><b>جامعة الملك فيصل — عمادة شؤون الطلاب</b></div>
+              <div class="infoItem"><span>الدرجة العلمية</span><b>أستاذ مشارك</b></div>
+              <div class="infoItem"><span>الدولة</span><b>المملكة العربية السعودية</b></div>
+              <div class="infoItem"><span>تاريخ الميلاد</span><b>24 / 10 / 1981</b></div>
+              <div class="infoItem"><span>البريد الجامعي</span><b>MAZAYED@KFU.EDU.SA</b></div>
+              <div class="infoItem"><span>الجوال</span><b>0580673992</b></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="education">
+      <div class="wrap">
+        <div class="sectionHead">
+          <h2>المؤهلات العلمية</h2>
+          <p>المسار الأكاديمي كما ورد في الموقع المنشور، من البكالوريوس حتى الترقية إلى أستاذ مشارك.</p>
+        </div>
+        <div class="cardsGrid">
+          <article class="listCard"><h3>بكالوريوس — 2002</h3><p>التربية البدنية، تخصص عام، كلية التربية الرياضية للبنين — جامعة الإسكندرية، مصر.</p></article>
+          <article class="listCard"><h3>ماجستير — 2007</h3><p>التربية البدنية، الجمباز والتمرينات. عنوان الرسالة: تأثير التدريب العقلي في تحسين مستوى أداء مهارة الشقلبة الخلفية في الجمباز.</p></article>
+          <article class="listCard"><h3>دكتوراه — 2011</h3><p>التربية البدنية، الجمباز والتمرينات. عنوان الرسالة: تأثير التصور العقلي في تطوير بعض القدرات الحس حركية ومستوى أداء جملة الحركات الأرضية في الجمباز.</p></article>
+          <article class="listCard"><h3>أستاذ مشارك — 2017</h3><p>التربية البدنية، الجمباز والتمرينات، جامعة الإسكندرية، مع 7 أبحاث مقدمة للجنة الترقي.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="positions">
+      <div class="wrap">
+        <div class="sectionHead">
+          <h2>المناصب والمهام الإدارية</h2>
+          <p>خبرات إدارية وأكاديمية في جامعة الإسكندرية وجامعة الملك فيصل، مع إبراز المهام الحالية في عمادة شؤون الطلاب.</p>
+        </div>
+        <div class="cardsGrid">
+          <article class="listCard"><h3>جامعة الإسكندرية</h3><ul><li>عضو فريق وحدة ضمان الجودة والاعتماد بكلية التربية الرياضية — 2010.</li><li>مشرف الإرشاد الأكاديمي ومنسق وحدة ضمان الجودة — 2011-2012.</li><li>أمين سر مجلس قسم تدريب التمرينات والجمباز، وعضو وحدة البحوث والمعلومات الرياضية.</li></ul></article>
+          <article class="listCard"><h3>جامعة الملك فيصل</h3><ul><li>عضو لجان الإعلام والعلاقات العامة، الجودة، الاختبارات العملية، وتسويق هوية كلية التربية.</li><li>مقرر لجنة الإرشاد الأكاديمي وعضو لجنة مراجعة وتطوير برنامج بكالوريوس التربية البدنية.</li><li>عضو لجنة التخطيط الاستراتيجي لوكالة الجامعة ولجنة ذوي الإعاقة.</li></ul></article>
+          <article class="listCard"><h3>المهام الحالية</h3><ul><li>مشرف عام على مكتب الجودة بعمادة شؤون الطلاب.</li><li>مشرف عام على مكتب ذوي الإعاقة بعمادة شؤون الطلاب.</li><li>بقرار رئيس الجامعة رقم 50447 بتاريخ 4/11/1441هـ.</li></ul></article>
+          <article class="listCard"><h3>محاور الخبرة</h3><ul><li>الجودة والاعتماد الأكاديمي.</li><li>الإرشاد الأكاديمي وخدمة الطلاب.</li><li>دعم ذوي الإعاقة وتطوير برامج التربية البدنية.</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="research">
+      <div class="wrap">
+        <div class="sectionHead">
+          <h2>الأبحاث العلمية المنشورة</h2>
+          <p>أبحاث منشورة في مجلات علمية دولية محكمة ومصنفة في Web of Science وScopus، إلى جانب أبحاث عربية في الجمباز والإعداد البدني والتدريب العقلي.</p>
+        </div>
+        <div class="paperGrid">
+          <article class="paperCard"><div class="paperMeta"><span class="q2">Q2-WOS</span><span>2025</span><span>3 اقتباسات</span></div><h3>Environmental Design Innovation in Hospitality</h3><p>Buildings — ISSN 2075-5309</p><a href="https://doi.org/10.3390/buildings15193474" target="_blank" rel="noopener">DOI</a></article>
+          <article class="paperCard"><div class="paperMeta"><span class="q2">Q2-WOS</span><span>2024</span><span>39 اقتباسًا</span></div><h3>Mental Health and Quality of Life Among University Students with Disabilities</h3><p>Sustainability — ISSN 2071-1050</p><a href="https://doi.org/10.3390/su16020644" target="_blank" rel="noopener">DOI</a></article>
+          <article class="paperCard"><div class="paperMeta"><span class="q2">Q2-WOS</span><span>2024</span><span>20 اقتباسًا</span></div><h3>Innovating Gastronomy Through Information Technology</h3><p>Information — MDPI — ISSN 2078-2489</p><a href="https://doi.org/10.3390/info15080471" target="_blank" rel="noopener">DOI</a></article>
+          <article class="paperCard"><div class="paperMeta"><span class="q2">Q2-WOS</span><span>2024</span><span>18 اقتباسًا</span></div><h3>Optimizing Quality of Life of Vulnerable Students</h3><p>Sustainability — MDPI — ISSN 2071-1050</p><a href="https://doi.org/10.3390/su16114646" target="_blank" rel="noopener">DOI</a></article>
+          <article class="paperCard"><div class="paperMeta"><span class="scopus">Scopus</span><span>2024</span><span>6 اقتباسات</span></div><h3>Risk Perception of Mental Health Disorders Among Disabled Students</h3><p>Journal of Disability Research — ISSN 1658-9912</p><a href="https://doi.org/10.57197/JDR-2024-0013" target="_blank" rel="noopener">DOI</a></article>
+          <article class="paperCard"><div class="paperMeta"><span class="q2">Q2-WOS</span><span>2024</span></div><h3>Positive Mental Health and Quality of Life Among Students with Disabilities and Diabetes</h3><p>Journal of Infrastructure, Policy and Development — ISSN 2572-7931</p><a href="https://doi.org/10.24294/jipd9673" target="_blank" rel="noopener">DOI</a></article>
+          <article class="paperCard"><div class="paperMeta"><span class="scopus">Scopus</span><span>2023</span><span>12 اقتباسًا</span></div><h3>University Disability Service Support, Family Support, and Friends' Support</h3><p>Journal of Disability Research — ISSN 1658-9912</p><a href="https://doi.org/10.57197/JDR-2023-0035" target="_blank" rel="noopener">DOI</a></article>
+          <article class="paperCard"><div class="paperMeta"><span class="rank">Q1-WOS</span><span>2022</span><span>18 اقتباسًا</span></div><h3>Physical Activities and Learning Experience of Higher Education Students</h3><p>International Journal of Environmental Research and Public Health</p><a href="https://doi.org/10.3390/ijerph192013417" target="_blank" rel="noopener">DOI</a></article>
+          <article class="paperCard"><div class="paperMeta"><span class="rank">Q1-WOS</span><span>2022</span><span>10 اقتباسات</span></div><h3>Physical Fitness Association with Mental Health Among Higher Education Students</h3><p>International Journal of Environmental Research and Public Health</p><a href="https://doi.org/10.3390/ijerph192215393" target="_blank" rel="noopener">DOI</a></article>
+        </div>
+        <div class="sectionHead" style="margin-top:34px">
+          <h2>أبحاث عربية مختارة</h2>
+          <p>نماذج من الأبحاث العربية المنشورة في مجالات الجمباز، الإعداد البدني، التدريب العقلي، والبيوميكانيك.</p>
+        </div>
+        <div class="cardsGrid">
+          <article class="listCard"><h3>2025</h3><p>تأثير برنامج للإعداد البدني الخاص القائم على القدرات الحس حركية والتصور العقلي في تطوير ديناميكية الأداء المهاري للحركات الأرضية للمبتدئين الكبار في الجمباز.</p></article>
+          <article class="listCard"><h3>2025</h3><p>تأثير إضافة تدريبات التوازن للبليومتركس بالطريقة التصادمية في برنامج الإعداد البدني على تطوير الأداء لناشئي الألعاب الجماعية تحت 16 سنة.</p></article>
+          <article class="listCard"><h3>2022</h3><p>دراسة مقارنة للمتغيرات البيوميكانيكية المؤثرة على أداء المرحلة التمهيدية لدى بعض مهارات المجموعة الثالثة على جهاز المتوازي في الجمباز الفني.</p></article>
+          <article class="listCard"><h3>2022</h3><p>تأثير التدريب العقلي في المناعة النفسية والأداء المهاري في مادة الجمباز لدى طلاب جامعة الملك فيصل.</p></article>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="https://scholar.google.com/citations?user=tPIm3YwAAAAJ&hl=ar" target="_blank" rel="noopener">عرض الملف الكامل على Google Scholar</a>
+          <a class="btn" href="#report">عرض تقرير الترقية التفصيلي</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="teaching">
+      <div class="wrap">
+        <div class="sectionHead">
+          <h2>التدريس والإشراف الأكاديمي</h2>
+          <p>خبرة تدريسية في جامعة الإسكندرية وجامعة الملك فيصل، تشمل مقررات الجمباز، الصحة واللياقة، التشريح، والإدارة.</p>
+        </div>
+        <div class="cardsGrid">
+          <article class="listCard"><h3>الدراسات العليا — جامعة الإسكندرية</h3><ul><li>مقرر تطبيقات في تدريب الجمباز الأرضي — 2014-2015.</li><li>مقرر تطبيقات تكنولوجية في الجمباز الأرضي — 2014-2015.</li><li>مقرر قراءات موجهة في تدريب الجمباز — 2015-2016.</li></ul></article>
+          <article class="listCard"><h3>البكالوريوس — جامعة الإسكندرية</h3><ul><li>مقرر الجمباز للمستويات الأول والثاني والثالث والرابع.</li><li>التمرينات والعروض.</li><li>طرق تدريس الجمباز.</li></ul></article>
+          <article class="listCard"><h3>البكالوريوس — جامعة الملك فيصل</h3><ul><li>الإدارة، التشريح، الصحة واللياقة.</li><li>أسس الجمباز 1 و2 و3.</li><li>أسس العروض للمستوى السابع.</li></ul></article>
+          <article class="listCard"><h3>الإشراف والمؤلفات</h3><ul><li>الإشراف على 3 رسائل ماجستير ودكتوراه في الجمباز والتربية البدنية.</li><li>كتب جامعية في أسس تدريب الجمباز للأعوام 2014، 2015، 2016.</li><li>كتاب الأسس النظرية والعملية في الجمباز — جامعة الملك فيصل، 2017.</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="conferences">
+      <div class="wrap">
+        <div class="sectionHead">
+          <h2>المؤتمرات والأنشطة</h2>
+          <p>مشاركات علمية ولجان تنظيمية وأنشطة تدريبية داخل مصر والمملكة العربية السعودية.</p>
+        </div>
+        <div class="cardsGrid">
+          <article class="listCard"><h3>مؤتمرات حديثة</h3><ul><li>المؤتمر الدولي للرياضة المعدلة لذوي الإعاقة والتنمية المستدامة — جامعة الملك فيصل، 2024.</li><li>المؤتمر الدولي الثاني لجودة الحياة والصحة النفسية للطلاب ذوي الإعاقة — محاضر رئيسي، 2023.</li><li>المؤتمر العلمي الدولي حول الرياضة والصحة النفسية في العصر الرقمي — عضو اللجنة العلمية، 2022.</li></ul></article>
+          <article class="listCard"><h3>مشاركات دولية مختارة</h3><ul><li>مؤتمر علوم الرياضة ودورها في خدمة المجتمع — جامعة طرابلس، 2020.</li><li>المؤتمر العلمي الدولي العاشر لعلوم التربية البدنية والرياضة — جامعة الإسكندرية، 2013.</li><li>Africa International Sport Convention — الإسكندرية، 2009.</li></ul></article>
+          <article class="listCard"><h3>أنشطة وخبرات أخرى</h3><ul><li>تنظيم وتقديم دورات وندوات وورش عمل لوحدة ضمان الجودة بجامعة الإسكندرية.</li><li>تنظيم فعاليات بقسم التربية البدنية في جامعة الملك فيصل.</li><li>إقامة ملتقى المستحدثات العلمية في الجمباز الفني بجامعة الملك فيصل.</li></ul></article>
+          <article class="listCard"><h3>التدريب والتطوير</h3><p><strong style="color:var(--teal);font-size:2rem">193+</strong><br>دورة تدريبية مُنجزة حتى عام 2022، وفق بيانات الموقع المنشور.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reportBand" id="report">
+      <div class="wrap">
+        <div class="sectionHead">
+          <h2>تقرير أبحاث الترقية</h2>
+          <p>القائمة التالية تلخص بنية التقرير المحدث، بينما يعرض الإطار المجاور نموذج الأبحاث الكامل ببطاقاته وملخصاته المنسدلة.</p>
+        </div>
+        <div class="reportShell">
+          <aside class="reportIntro">
+            <h2>نموذج الأبحاث المحدث بالتقرير البحثي</h2>
+            <p>تم إدراج تقرير أبحاث الترقية داخل الموقع بدل أن يكون ملفًا منفصلًا فقط. يمكن للزائر استعراضه هنا أو فتحه في صفحة مستقلة للطباعة كملف PDF.</p>
+            <a class="btn primary" href="research-report.html" target="_blank" rel="noopener">فتح التقرير في صفحة مستقلة</a>
+            <ul class="researchList">
+              <li>ملخصات عربية وإنجليزية داخل بطاقات بحثية تفاعلية.</li>
+              <li>فلاتر بحث حسب السنة والمحور والتصنيف.</li>
+              <li>إبراز اللياقة البدنية كتخصص محوري في ملف الترقية.</li>
+              <li>خط زمني للنشر ومؤشرات مرئية جاهزة للعرض والطباعة.</li>
+            </ul>
+          </aside>
+          <div class="reportFrame" aria-label="معاينة التقرير البحثي">
+            <iframe src="research-report.html" title="تقرير أبحاث الترقية"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="sectionHead">
+          <h2>تنظيم الصفحة الجديدة</h2>
+          <p>تم توزيع بيانات الموقع المنشور على أقسام قصيرة قابلة للمسح السريع، مع ترك التفاصيل البحثية الكاملة داخل التقرير التفاعلي.</p>
+        </div>
+        <div class="timeline">
+          <div class="step"><strong>1. بيانات شخصية موثقة</strong><p>جهة العمل، الدرجة العلمية، البريد، الجوال، والمهام الحالية.</p></div>
+          <div class="step"><strong>2. سجل أكاديمي كامل</strong><p>المؤهلات، المناصب، التدريس، المؤتمرات، والأنشطة التدريبية.</p></div>
+          <div class="step"><strong>3. تقرير بحثي تفاعلي</strong><p>نموذج أبحاث الترقية مدمج في الصفحة ومتاح للطباعة كملف PDF.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div>
+          <h2>د. محمد عبد الحميد فهمي زايد</h2>
+          <p>MAZAYED@KFU.EDU.SA · MOHAMMEDZAYED@YAHOO.COM · 0580673992 · هاتف المكتب 0135896361</p>
+        </div>
+        <div class="actions" style="margin-top:0">
+          <a class="btn primary" href="research-report.html" target="_blank" rel="noopener">تحميل/طباعة ملف الأبحاث</a>
+          <a class="btn" href="https://scholar.google.com/citations?user=tPIm3YwAAAAJ&hl=ar" target="_blank" rel="noopener">Google Scholar</a>
+          <a class="btn" href="mailto:MAZAYED@KFU.EDU.SA">البريد الجامعي</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 د. محمد عبد الحميد فهمي زايد. صفحة HTML محلية قابلة للنشر على أي استضافة ثابتة.</div>
+  </footer>
+  <script>
+    document.querySelectorAll('main > section:not(.hero):not(.contact)').forEach((section) => {
+      const wrap = section.querySelector(':scope > .wrap');
+      const head = wrap && wrap.querySelector(':scope > .sectionHead');
+      if (!wrap || !head) return;
+
+      const body = document.createElement('div');
+      body.className = 'sectionBody';
+      while (head.nextSibling) body.appendChild(head.nextSibling);
+      wrap.appendChild(body);
+
+      head.setAttribute('role', 'button');
+      head.setAttribute('tabindex', '0');
+      head.setAttribute('aria-expanded', 'true');
+      head.addEventListener('click', () => {
+        const collapsed = section.classList.toggle('is-collapsed');
+        head.setAttribute('aria-expanded', String(!collapsed));
+      });
+      head.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          head.click();
+        }
+      });
+    });
+  </script>
+</body>
+</html>

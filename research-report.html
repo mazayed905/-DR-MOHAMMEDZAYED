@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>أبحاث الترقية | د. محمد عبد الحميد فهمي زايد | عرض إنفوجرافيك</title>
+  <style>
+    :root{
+      --bg:#07111f; --bg2:#0c1b2d; --card:rgba(255,255,255,.095); --card2:rgba(255,255,255,.14);
+      --line:rgba(255,255,255,.18); --text:#f7fbff; --muted:#c5d4e6; --gold:#ffd166;
+      --green:#06d6a0; --cyan:#4cc9f0; --blue:#4361ee; --pink:#ef476f; --violet:#9b5de5;
+      --shadow:0 22px 55px rgba(0,0,0,.30); --radius:24px;
+      --font: "Tahoma", "Arial", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:var(--font);background:radial-gradient(circle at 15% 0%, rgba(76,201,240,.22), transparent 35%), radial-gradient(circle at 80% 10%, rgba(239,71,111,.16), transparent 34%), linear-gradient(135deg,var(--bg),var(--bg2) 55%,#07101a); color:var(--text); line-height:1.85; min-height:100vh;}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,#000,transparent 88%);}
+    a{color:inherit}.skip{position:absolute;top:-70px;right:16px;background:#fff;color:#07111f;padding:8px 14px;border-radius:12px;z-index:9}.skip:focus{top:16px}.wrap{width:min(1240px,94vw);margin:auto}.hero{position:relative;padding:42px 0 24px}.topbar{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-bottom:22px}.brand{display:flex;gap:12px;align-items:center}.logo{width:58px;height:58px;border-radius:20px;background:conic-gradient(from 90deg,var(--green),var(--cyan),var(--violet),var(--pink),var(--gold),var(--green));display:grid;place-items:center;box-shadow:0 0 30px rgba(76,201,240,.28);font-weight:900;color:#07111f}.nav{display:flex;gap:8px;flex-wrap:wrap}.nav a,.btn{border:1px solid var(--line);background:rgba(255,255,255,.08);color:var(--text);padding:9px 14px;border-radius:999px;text-decoration:none;cursor:pointer;transition:.25s;backdrop-filter:blur(12px)}.nav a:hover,.btn:hover,.nav a:focus,.btn:focus{transform:translateY(-2px);box-shadow:0 0 0 4px rgba(76,201,240,.12),0 10px 25px rgba(0,0,0,.22);outline:0}.heroGrid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:stretch}.panel{border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,.075));border-radius:var(--radius);box-shadow:var(--shadow);backdrop-filter:blur(16px);overflow:hidden}.heroText{padding:32px}.eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(255,209,102,.36);background:rgba(255,209,102,.11);color:#fff4c2;padding:6px 12px;border-radius:999px;font-size:.9rem}h1{font-size:clamp(2rem,5vw,4.8rem);line-height:1.14;margin:18px 0 12px;letter-spacing:-1px}.subtitle{font-size:1.08rem;color:var(--muted);margin:0 0 18px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.tag{font-size:.88rem;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid var(--line);color:#eaf4ff}.tag.fit{background:rgba(6,214,160,.13);border-color:rgba(6,214,160,.38);color:#caffef}.tag.q1{background:rgba(255,209,102,.15);border-color:rgba(255,209,102,.45);color:#fff2bd}.heroViz{padding:24px;display:grid;place-items:center;min-height:370px}.orb{position:relative;width:min(360px,84vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,rgba(255,255,255,.16),rgba(255,255,255,.04) 44%,transparent 45%),conic-gradient(var(--green) 0 180deg,var(--cyan) 180deg 270deg,var(--gold) 270deg 338deg,var(--pink) 338deg 360deg);box-shadow:inset 0 0 0 18px rgba(7,17,31,.72),0 0 50px rgba(6,214,160,.20)}.orbInner{width:58%;aspect-ratio:1;border-radius:50%;background:rgba(7,17,31,.9);border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;text-align:center;padding:20px}.orbInner b{font-size:2.2rem;color:var(--green);display:block}.legend{display:grid;gap:8px;width:100%;margin-top:18px}.legend div{display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:14px;padding:8px 10px}.dot{width:12px;height:12px;border-radius:50%;display:inline-block;margin-left:8px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0 26px}.stat{padding:18px;border-radius:22px;border:1px solid var(--line);background:rgba(255,255,255,.095);box-shadow:0 10px 28px rgba(0,0,0,.18)}.stat b{display:block;font-size:2.1rem;line-height:1;color:#fff}.stat span{color:var(--muted);font-size:.95rem}.section{padding:26px 0}.sectionTitle{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:14px}.sectionTitle h2{font-size:clamp(1.5rem,3vw,2.4rem);margin:0}.sectionTitle p{margin:0;color:var(--muted);max-width:680px}.topicGrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.mapCard{padding:22px}.map{position:relative;min-height:430px;display:grid;place-items:center;overflow:hidden}.centerNode{position:absolute;z-index:3;width:188px;height:188px;border-radius:50%;background:radial-gradient(circle,rgba(6,214,160,.32),rgba(6,214,160,.10));border:1px solid rgba(6,214,160,.45);display:grid;place-items:center;text-align:center;padding:22px;box-shadow:0 0 40px rgba(6,214,160,.22)}.node{position:absolute;width:190px;min-height:86px;border-radius:22px;border:1px solid var(--line);background:rgba(255,255,255,.10);padding:13px;text-align:center;box-shadow:0 12px 26px rgba(0,0,0,.2)}.node small{display:block;color:var(--muted);font-size:.78rem}.n1{top:12px;right:6%}.n2{top:12px;left:6%}.n3{bottom:26px;right:8%}.n4{bottom:26px;left:8%}.ringLine{position:absolute;inset:74px;border:1px dashed rgba(255,255,255,.22);border-radius:50%;}.topicBars{display:grid;gap:12px}.barBox{padding:14px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.075)}.barMeta{display:flex;justify-content:space-between;gap:12px;margin-bottom:8px}.bar{height:12px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--green),var(--cyan));}.tools{position:sticky;top:0;z-index:5;padding:12px 0;background:linear-gradient(to bottom,rgba(7,17,31,.94),rgba(7,17,31,.72));backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}.filters{display:grid;grid-template-columns:1.4fr repeat(3,.75fr);gap:10px}input,select{width:100%;border:1px solid var(--line);border-radius:16px;padding:12px 14px;background:rgba(255,255,255,.10);color:#fff;font-family:inherit;outline:0}select option{color:#07111f}input:focus,select:focus{box-shadow:0 0 0 4px rgba(76,201,240,.14);border-color:rgba(76,201,240,.55)}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.paper{position:relative;padding:20px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.075));box-shadow:0 14px 34px rgba(0,0,0,.20);overflow:hidden}.paper:before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:6px;background:var(--cyan)}.paper.fit:before{background:var(--green)}.paper.gym:before{background:var(--gold)}.paper.tech:before{background:var(--violet)}.paper h3{margin:0 0 12px;font-size:1.12rem;line-height:1.6}.meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.pill{border:1px solid var(--line);background:rgba(255,255,255,.08);border-radius:999px;padding:4px 9px;font-size:.78rem;color:#edf7ff}.pill.core{background:rgba(6,214,160,.16);border-color:rgba(6,214,160,.35);color:#d6fff2}.pill.rank{background:rgba(255,209,102,.14);border-color:rgba(255,209,102,.36);color:#fff3bd}.summaries{display:grid;grid-template-columns:1fr 1fr;gap:12px}.summary{border:1px solid rgba(255,255,255,.12);background:rgba(0,0,0,.10);border-radius:18px;padding:12px}.summary b{display:block;color:#fff;margin-bottom:5px}.summary p{margin:0;color:#dbe8f7;font-size:.92rem}.dropStack{display:grid;gap:10px;margin-top:12px}.abstractDrop{border:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.10);border-radius:18px;overflow:hidden}.abstractDrop summary{list-style:none;cursor:pointer;padding:12px 14px;font-weight:900;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:10px}.abstractDrop summary::-webkit-details-marker{display:none}.abstractDrop summary:after{content:'+';width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);font-weight:900}.abstractDrop[open] summary:after{content:'−';background:rgba(6,214,160,.18);border-color:rgba(6,214,160,.35)}.abstractDrop .summary{border:0;border-top:1px solid rgba(255,255,255,.12);border-radius:0;background:rgba(255,255,255,.045)}.summary ul{margin:0;padding-inline-start:20px;color:#dbe8f7}.summary li{margin:6px 0;line-height:1.8}.sourceBox{font-size:.84rem;color:var(--muted);word-break:break-word}.sourceBox b{color:#fff} .paperFooter{display:flex;gap:8px;justify-content:space-between;align-items:center;margin-top:14px;color:var(--muted);font-size:.88rem}.doi{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-decoration:none;border-bottom:1px dotted rgba(255,255,255,.4)}.timeline{display:grid;gap:10px}.yearRow{display:grid;grid-template-columns:90px 1fr;gap:12px;align-items:center}.yearBadge{font-weight:900;color:#fff;background:rgba(255,255,255,.11);border:1px solid var(--line);border-radius:18px;padding:10px;text-align:center}.yearTrack{height:46px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.07);display:flex;align-items:center;gap:6px;padding:6px}.yearChip{height:100%;min-width:42px;border-radius:14px;display:grid;place-items:center;background:rgba(76,201,240,.2);border:1px solid rgba(76,201,240,.3);font-size:.78rem}.note{color:var(--muted);font-size:.93rem;border:1px dashed rgba(255,255,255,.22);background:rgba(255,255,255,.06);border-radius:18px;padding:14px}.footer{padding:28px 0 40px;color:var(--muted);text-align:center}.printOnly{display:none}body.enMode [data-ar]{display:none!important}body.enMode [data-en]{display:block!important}body:not(.enMode) [data-en]{display:none!important}body:not(.enMode) [data-ar]{display:block!important}@media(max-width:980px){.heroGrid,.topicGrid,.cards{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:1fr 1fr}.summaries{grid-template-columns:1fr}.node{position:relative;inset:auto!important;width:100%;}.map{display:grid;grid-template-columns:1fr;gap:10px;place-items:stretch}.centerNode,.ringLine{position:relative;inset:auto;width:100%;height:auto;border-radius:24px}.ringLine{display:none}}@media(max-width:640px){.stats{grid-template-columns:1fr}.filters{grid-template-columns:1fr}.heroText{padding:22px}.topbar{align-items:flex-start}.nav{width:100%}}
+    @media print{body{background:#fff;color:#111}.tools,.nav,.btn,.skip{display:none!important}.wrap{width:100%;margin:0}.panel,.stat,.paper,.mapCard,.barBox,.note{background:#fff!important;color:#111!important;box-shadow:none!important;border-color:#ccc!important}.hero{padding:0}.heroGrid,.topicGrid,.cards{grid-template-columns:1fr}.subtitle,.sectionTitle p,.summary p,.footer,.pill,.stat span,.legend,.note{color:#333!important}.paper{break-inside:avoid;page-break-inside:avoid;margin-bottom:10px}.summary{background:#fafafa!important;border-color:#ddd!important}.paper:before{display:none}.orb{display:none}.printOnly{display:block}.section{padding:10px 0}.sectionTitle h2,h1{color:#111}.tag,.pill{background:#f5f5f5!important;color:#111!important;border-color:#ddd!important}a{color:#111;text-decoration:none}@page{size:A4 landscape;margin:10mm}}
+  </style>
+</head>
+<body class="langAr">
+  <a href="#papers" class="skip">تخطي إلى الأبحاث</a>
+  <header class="hero">
+    <div class="wrap">
+      <div class="topbar">
+        <div class="brand"><div class="logo">PF</div><div><strong>ملف أبحاث الترقية</strong><br><span style="color:var(--muted)">Promotion Research Portfolio</span></div></div>
+        <nav class="nav" aria-label="روابط الصفحة">
+          <a href="#infographic">الإنفوجرافيك</a><a href="#papers">الأبحاث</a><a href="#timeline">الخط الزمني</a>
+          <button class="btn" id="langBtn" type="button">English / عربي</button><button class="btn" id="toggleDetails" type="button">فتح الملخصات</button><button class="btn" onclick="window.print()" type="button">طباعة / PDF</button>
+        </nav>
+      </div>
+      <div class="heroGrid">
+        <section class="panel heroText">
+          <span class="eyebrow">لجنة التدريب الرياضي • الترقية إلى وظيفة أستاذ</span>
+          <h1 data-ar>أبحاث الترقية العلمية<br>د. محمد عبد الحميد فهمي زايد</h1>
+          <h1 data-en>Promotion Research Portfolio<br>Dr. Mohamed Abdel Hamid Fahmy Zayed</h1>
+          <p class="subtitle" data-ar>عرض تفاعلي مفرد بصيغة HTML يبرز الإنتاج العلمي، والملخصات العربية والإنجليزية، ومحاور البحث، مع إظهار <strong style="color:var(--green)">اللياقة البدنية</strong> كتخصص محوري ممتد بين الصحة النفسية، جودة الحياة، الأداء، الجمباز، والتدريب الرياضي.</p>
+          <p class="subtitle" data-en>A single-file interactive HTML presentation highlighting the research portfolio, bilingual summaries, thematic clusters, and <strong style="color:var(--green)">physical fitness</strong> as a central specialization connecting mental health, quality of life, performance, gymnastics, and sports training.</p>
+          <div class="tags"><span class="tag fit">اللياقة البدنية Physical Fitness</span><span class="tag">الجمباز Gymnastics</span><span class="tag">جودة الحياة Quality of Life</span><span class="tag q1">Q1 / Q2 WOS</span><span class="tag">ذوو الإعاقة Disability Support</span></div>
+        </section>
+        <aside class="panel heroViz" aria-label="مخطط نسبة التخصصات">
+          <div>
+            <div class="orb"><div class="orbInner"><span data-ar>حضور تخصص</span><span data-en>Specialty Focus</span><b>50%</b><span data-ar>لياقة / نشاط بدني مباشر</span><span data-en>Direct fitness / physical activity</span></div></div>
+            <div class="legend" aria-label="وسيلة إيضاح">
+              <div><span><i class="dot" style="background:var(--green)"></i>اللياقة والنشاط البدني</span><b>8</b></div>
+              <div><span><i class="dot" style="background:var(--cyan)"></i>جودة الحياة والصحة النفسية</span><b>7</b></div>
+              <div><span><i class="dot" style="background:var(--gold)"></i>الجمباز والتدريب</span><b>4</b></div>
+              <div><span><i class="dot" style="background:var(--violet)"></i>استدامة وتقنية</span><b>3</b></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+      <div class="stats" id="stats"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="infographic">
+      <div class="wrap">
+        <div class="sectionTitle"><h2>إنفوجرافيك المحاور البحثية</h2><p>تم وضع اللياقة البدنية في المركز لأنها تظهر مباشرة في أبحاث الصحة النفسية، جودة الحياة، الأداء الوظيفي، النشاط البدني، والإعداد البدني الخاص.</p></div>
+        <div class="topicGrid">
+          <div class="panel mapCard">
+            <div class="map" aria-label="خريطة موضوعية">
+              <div class="ringLine"></div>
+              <div class="centerNode"><strong>اللياقة البدنية</strong><small>تخصص محوري / Physical Fitness</small></div>
+              <div class="node n1"><strong>جودة الحياة</strong><small>طلاب الجامعة، الفئات الضعيفة، ذوو الإعاقة</small></div>
+              <div class="node n2"><strong>الصحة النفسية</strong><small>القلق، الرفاه، المناعة النفسية، COVID-19</small></div>
+              <div class="node n3"><strong>الأداء الرياضي</strong><small>جمباز، بيوميكانيك، إعداد بدني، توازن</small></div>
+              <div class="node n4"><strong>الأداء المهني</strong><small>العمل، البحّارة، الجامعات، الكفاءة الأدائية</small></div>
+            </div>
+          </div>
+          <div class="panel mapCard">
+            <div class="topicBars" id="topicBars"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tools" id="papers">
+      <div class="wrap">
+        <div class="filters" role="search">
+          <input id="search" placeholder="ابحث بعنوان البحث، المجلة، DOI، أو الموضوع..." aria-label="بحث في الأبحاث" />
+          <select id="cat" aria-label="تصفية حسب المحور"><option value="all">كل المحاور</option></select>
+          <select id="year" aria-label="تصفية حسب السنة"><option value="all">كل السنوات</option></select>
+          <select id="rank" aria-label="تصفية حسب التصنيف"><option value="all">كل التصنيفات</option></select>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="sectionTitle"><h2>بطاقات الأبحاث والملخصات</h2><p id="countText">—</p></div>
+        <div class="cards" id="cards"></div>
+      </div>
+    </section>
+
+    <section class="section" id="timeline">
+      <div class="wrap">
+        <div class="sectionTitle"><h2>الخط الزمني للنشر</h2><p>توزيع الأبحاث حسب سنة النشر، مع ترميز سريع للمحاور.</p></div>
+        <div class="panel mapCard"><div class="timeline" id="timelineRows"></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="note"><strong>ملاحظة تنفيذية:</strong> أُعيد هذا العرض إلى الشكل السابق، مع تحويل الملخصات والنتائج والتوصيات إلى قوائم منسدلة داخل كل بطاقة. تم تحديث الأبحاث العربية المرفقة من ملفات PDF التي زودتني بها، مع إبراز اللياقة البدنية والجمباز والإعداد البدني كتخصص محوري في العرض.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap">إعداد وتصميم العرض: د. محمد عبد الحميد فهمي زايد • صفحة HTML مفردة تعمل دون اتصال • قابلة للطباعة PDF</div></footer>
+
+  <script>
+    const papers = [
+      {
+            "n": 1,
+            "year": 2026,
+            "month": "2026/1",
+            "title": "Workplace Spirituality, Employee Well-Being, and Individual Work Performance in Public Universities: A Gender-Integrated Model",
+            "journal": "International Journal of Customer Relationship Marketing and Management (IJCRMM) – IGI Global Scientific Publishing",
+            "issn": "1947-9247",
+            "doi": "10.4018/IJCRMM.402191",
+            "rank": "WOS / Publisher-indexed",
+            "category": "الإدارة والرفاه المهني",
+            "type": "org",
+            "fitness": false,
+            "ar": "يعرض البحث نموذجًا تفسيريًا يربط بين الروحانية في بيئة العمل ورفاهية أعضاء هيئة التدريس والأداء الفردي في الجامعات السعودية الحكومية، مع إدماج النوع الاجتماعي كعامل تحليلي. اعتمدت الدراسة على مسح كمي لأعضاء هيئة التدريس في جامعات حكومية بالرياض، واستخدمت نمذجة المعادلات البنائية لاختبار العلاقات المباشرة وغير المباشرة بين المتغيرات.",
+            "en": "The study develops a gender-integrated model linking workplace spirituality, employee well-being, and individual work performance in Saudi public universities. It used a quantitative survey of faculty members in public universities in Riyadh and structural equation modeling to test direct and indirect relationships among the constructs.",
+            "results": [
+                  "وجود أثر إيجابي للروحانية في بيئة العمل على رفاهية العاملين.",
+                  "وجود أثر إيجابي للرفاه الوظيفي على الأداء الفردي.",
+                  "وجود أثر مباشر وغير مباشر للروحانية في العمل على الأداء من خلال الرفاه الوظيفي.",
+                  "أضاف النوع الاجتماعي قدرة تفسيرية للنموذج، مع ظهور التأثير بصورة أقوى لدى الأكاديميات الإناث في النتائج المنشورة."
+            ],
+            "recommendations": [
+                  "دمج معنى العمل والانتماء وقيم الدعم النفسي داخل سياسات الجامعات.",
+                  "تصميم ممارسات قيادية وتنظيمية تعزز رفاهية أعضاء هيئة التدريس وتوازنهم المهني.",
+                  "توجيه برامج الدعم والتطوير المهني بما يراعي الفروق المرتبطة بالنوع الاجتماعي وسياق الجامعات السعودية."
+            ],
+            "source": "IGI Global DOI + نص بحثي متاح عبر ResearchGate",
+            "status": "ملخص ونتائج موثقة من نص منشور/صفحة بحثية متاحة"
+      },
+      {
+            "n": 2,
+            "year": 2025,
+            "month": "2025/10/1",
+            "title": "Environmental Design Innovation in Hospitality: A Sustainable Framework for Evaluating Biophilic Interiors in Rooftop Restaurants",
+            "journal": "Buildings – MDPI",
+            "issn": "2075-5309",
+            "doi": "10.3390/buildings15193474",
+            "rank": "Q2-WOS",
+            "category": "الاستدامة وجودة الحياة",
+            "type": "tech",
+            "fitness": false,
+            "ar": "يتناول البحث الابتكار في التصميم البيئي للضيافة من خلال بناء إطار مستدام لتقييم عناصر التصميم الحيوي في مطاعم الأسطح. يجمع الإطار بين تقييم الخبراء وتجربة المستخدمين لقياس أثر العناصر الطبيعية مثل الإضاءة والمواد الطبيعية والخضرة والماء والرموز الثقافية في تحسين الراحة والرضا والاستدامة التشغيلية.",
+            "en": "The paper proposes a sustainable framework for evaluating biophilic interior elements in rooftop restaurants. It combines expert assessment with guest perceptions to examine how natural materials, daylight, greenery, water features, and cultural motifs affect comfort, satisfaction, and operational sustainability.",
+            "results": [
+                  "أظهرت العناصر الحيوية عالية الأداء أثرًا إيجابيًا في الراحة النفسية والتجربة الحسية والرضا العام.",
+                  "ارتبطت القرب من الطبيعة، والإضاءة الطبيعية، والنباتات، والماء، والمواد الطبيعية بارتفاع احتمالية التوصية والعودة.",
+                  "قدّم التصميم الحيوي حلولًا منخفضة التكلفة وقابلة للتكييف مع السياق المحلي في بيئات الضيافة."
+            ],
+            "recommendations": [
+                  "اعتماد عناصر التصميم الحيوي في مطاعم الأسطح بصورة مرنة ومناسبة للسياق الثقافي والمناخي.",
+                  "دمج مبادئ التصميم الشامل لضمان الوصول والشمول والعدالة المكانية.",
+                  "ربط قرارات التصميم بالرفاه، والاستدامة، وتجربة المستخدم، وأهداف التنمية المستدامة."
+            ],
+            "source": "MDPI Buildings DOI + نص بحثي متاح",
+            "status": "ملخص ونتائج موثقة من صفحة الناشر/نص بحثي متاح"
+      },
+      {
+            "n": 3,
+            "year": 2024,
+            "month": "2024/11/12",
+            "title": "Positive Mental Health and Quality of Life among Students with Disabilities and Diabetes: Unraveling the Role of Physical Fitness",
+            "journal": "Journal of Infrastructure, Policy and Development – EnPress",
+            "issn": "2572-7931",
+            "doi": "10.24294/jipd9673",
+            "rank": "WOS",
+            "category": "اللياقة البدنية وجودة الحياة",
+            "type": "fit",
+            "fitness": true,
+            "ar": "يفحص البحث العلاقة بين الصحة النفسية الإيجابية وجودة الحياة لدى طلبة الجامعات من ذوي الإعاقة والسكري في المملكة العربية السعودية، مع اختبار الدور المعدل للياقة البدنية. اعتمدت الدراسة على مسح كمي واسع وتحليل PLS-SEM لقياس أثر أبعاد الصحة النفسية الإيجابية في جودة الحياة تحت مستويات مختلفة من اللياقة.",
+            "en": "The study examines how positive mental health dimensions relate to quality of life among Saudi university students with disabilities and diabetes, while testing physical fitness as a moderator. A large-scale survey and PLS-SEM were used to assess the impact of positive mental health factors under different levels of physical fitness.",
+            "results": [
+                  "أظهرت جميع أبعاد الصحة النفسية الإيجابية علاقات مباشرة موجبة ودالة بجودة الحياة.",
+                  "أكدت النتائج أن اللياقة البدنية تعدل العلاقة بين أبعاد الصحة النفسية وجودة الحياة.",
+                  "تُبرز النتائج أن اللياقة البدنية ليست متغيرًا تابعًا فقط، بل عاملًا داعمًا لتعظيم أثر الصحة النفسية الإيجابية."
+            ],
+            "recommendations": [
+                  "تطوير برامج لياقة بدنية موجهة لطلبة ذوي الإعاقة والسكري داخل الجامعات.",
+                  "دمج الدعم النفسي، والتسهيلات الأكاديمية، وبرامج الصحة والرفاه في إطار واحد.",
+                  "إشراك المجتمع المحلي ومقدمي الخدمات الصحية في تصميم سياسات جامعية دامجة."
+            ],
+            "source": "EnPress / Article DOI",
+            "status": "ملخص منشور موثق من صفحة المقال/الفهرسة"
+      },
+      {
+            "n": 4,
+            "year": 2024,
+            "month": "2024/8/8",
+            "title": "Innovating Gastronomy through Information Technology: A Bibliometric Analysis of 3D Food Printing for Present and Future Research",
+            "journal": "Information – MDPI",
+            "issn": "2078-2489",
+            "doi": "10.3390/info15080471",
+            "rank": "Q2-WOS",
+            "category": "تقنيات الغذاء والتحليل الببليومتري",
+            "type": "tech",
+            "fitness": false,
+            "ar": "يقدم البحث تحليلًا ببليومتريًا لاتجاهات الطباعة ثلاثية الأبعاد للأغذية بوصفها مجالًا ناشئًا يجمع بين تكنولوجيا المعلومات، والابتكار الغذائي، والاستدامة. استخدم البحث قاعدة Scopus ومنهجية PRISMA لتحديد الأدبيات الأكثر صلة، ثم حلل الإنتاج العلمي، والدول والمؤسسات الرائدة، والمؤلفين، والكلمات المفتاحية، والتوجهات المستقبلية.",
+            "en": "This bibliometric study maps the evolution of 3D food printing as an emerging field connecting information technology, gastronomic innovation, and sustainability. It used Scopus data and PRISMA screening to identify relevant literature, then analyzed publication growth, leading countries and institutions, authorship, keywords, and future research directions.",
+            "results": [
+                  "ارتفع الاهتمام البحثي بالطباعة ثلاثية الأبعاد للأغذية بوضوح خلال السنوات الأخيرة، خاصة بين 2021 و2023.",
+                  "برزت الصين وعدد من المؤسسات البحثية الآسيوية والدولية ضمن أكثر البيئات إنتاجًا في المجال.",
+                  "أظهرت خرائط الكلمات المفتاحية تمركزًا حول الطباعة ثلاثية الأبعاد، تصميم الغذاء، المواد، القبول، والاستدامة."
+            ],
+            "recommendations": [
+                  "توجيه الدراسات المستقبلية نحو قبول المستهلك، وخصائص المواد، والتطبيقات الغذائية الصحية والشخصية.",
+                  "توسيع الربط بين تقنيات الغذاء والاستدامة وتقليل الهدر الغذائي.",
+                  "تشجيع الدراسات التطبيقية التي تربط الابتكار التقني بتجربة المستهلك وسلامة الغذاء."
+            ],
+            "source": "MDPI Information",
+            "status": "ملخص ونتائج موثقة من صفحة الناشر"
+      },
+      {
+            "n": 5,
+            "year": 2024,
+            "month": "2024/5/30",
+            "title": "Optimizing Quality of Life of Vulnerable Students: The Impact of Physical Fitness, Self-Esteem, and Academic Performance: A Case Study of Saudi Arabia Universities",
+            "journal": "Sustainability – MDPI",
+            "issn": "2071-1050",
+            "doi": "10.3390/su16114646",
+            "rank": "Q2-WOS",
+            "category": "اللياقة البدنية والطلبة المعرضون للمخاطر",
+            "type": "fit",
+            "fitness": true,
+            "ar": "يركز البحث على تحسين جودة حياة الطلبة الأكثر عرضة للمخاطر في الجامعات السعودية من خلال اختبار أثر النشاط/اللياقة البدنية، وتقدير الذات البدني، والأداء الأكاديمي. استخدمت الدراسة نموذجًا بنائيًا يوضح المسارات المباشرة وغير المباشرة بين المتغيرات ويبرز دور تقدير الذات البدني كآلية وسيطة.",
+            "en": "The study investigates how physical activity/fitness, physical self-esteem, and academic performance contribute to quality of life among vulnerable students in Saudi universities. A structural model was used to test both direct and indirect pathways and to highlight the mediating role of physical self-esteem.",
+            "results": [
+                  "أثبتت النتائج أن الأنشطة البدنية وتقدير الذات البدني يسهمان مباشرة وغير مباشرة في تحسين جودة الحياة.",
+                  "ظهر أثر الأداء الأكاديمي في جودة الحياة بصورة غير مباشرة من خلال تقدير الذات البدني.",
+                  "يعكس النموذج أهمية اللياقة البدنية في بناء الرفاه النفسي والتكيف الأكاديمي لدى الفئات الطلابية الهشة."
+            ],
+            "recommendations": [
+                  "تبني برامج جامعية تجمع بين النشاط البدني، ودعم تقدير الذات البدني، والمتابعة الأكاديمية.",
+                  "تصميم تدخلات خاصة بالطلبة الأكثر عرضة للمخاطر تراعي الجوانب البدنية والنفسية والتعليمية.",
+                  "استخدام مؤشرات جودة الحياة لتقييم أثر البرامج الرياضية والصحية في الجامعات."
+            ],
+            "source": "MDPI Sustainability / RePEc",
+            "status": "ملخص موثق من صفحة الناشر/الفهرسة"
+      },
+      {
+            "n": 6,
+            "year": 2024,
+            "month": "2024/2/29",
+            "title": "Risk Perception of Mental Health Disorders among Disabled Students and Their Quality of Life: The Role of University Disability Service Support",
+            "journal": "Journal of Disability Research – King Salman Center for Disability Research",
+            "issn": "1658-9912",
+            "doi": "10.57197/JDR-2024-0013",
+            "rank": "Journal of Disability Research",
+            "category": "خدمات ذوي الإعاقة والصحة النفسية",
+            "type": "disability",
+            "fitness": false,
+            "ar": "تبحث الدراسة إدراك مخاطر اضطرابات الصحة النفسية لدى الطلبة ذوي الإعاقة وعلاقته بجودة حياتهم، مع اختبار دور دعم خدمات ذوي الإعاقة في الجامعة. اعتمدت الدراسة على تصميم كمي مقطعي وتحليل PLS-SEM لعينة من طلبة ذوي الإعاقة في الجامعات السعودية.",
+            "en": "The study examines perceived risk of mental health disorders among students with disabilities and its association with their quality of life, while testing the role of university disability service support. A cross-sectional quantitative design and PLS-SEM were applied to data from disabled students in Saudi universities.",
+            "results": [
+                  "ارتبطت مؤشرات الاكتئاب والقلق والضغط النفسي سلبًا بجودة حياة الطلبة ذوي الإعاقة.",
+                  "كان لدعم خدمات ذوي الإعاقة بالجامعة أثر إيجابي في جودة الحياة.",
+                  "أظهرت النتائج أن الدعم الجامعي يمكن أن يخفف الآثار السلبية لاضطرابات الصحة النفسية على جودة الحياة."
+            ],
+            "recommendations": [
+                  "تعزيز خدمات دعم الطلبة ذوي الإعاقة داخل الجامعات على نحو متكامل ومستدام.",
+                  "إدراج الفحص المبكر للصحة النفسية ضمن منظومة خدمات الإعاقة.",
+                  "تدريب مقدمي الخدمات الجامعية على التدخلات النفسية والاجتماعية الداعمة لجودة الحياة."
+            ],
+            "source": "DOAJ / Journal of Disability Research",
+            "status": "ملخص منشور موثق"
+      },
+      {
+            "n": 7,
+            "year": 2024,
+            "month": "2024/1/11",
+            "title": "Mental Health and Quality of Life among University Students with Disabilities: The Moderating Role of Religiosity and Social Connectedness",
+            "journal": "Sustainability – MDPI",
+            "issn": "2071-1050",
+            "doi": "10.3390/su16020644",
+            "rank": "Q2-WOS",
+            "category": "الصحة النفسية والاندماج الاجتماعي",
+            "type": "org",
+            "fitness": false,
+            "ar": "تتناول الدراسة علاقة اضطرابات الصحة النفسية بجودة الحياة لدى طلبة الجامعات من ذوي الإعاقة، مع اختبار الدور المعدل للتدين والترابط الاجتماعي. اعتمدت الدراسة على تحليل كمي لاختبار تأثير القلق والاكتئاب والضغط النفسي على جودة الحياة، وكيف يمكن للعوامل الاجتماعية والروحية أن تخفف بعض هذه التأثيرات.",
+            "en": "The study investigates the relationship between mental health disorders and quality of life among university students with disabilities, while testing religiosity and social connectedness as moderators. Quantitative modeling was used to assess the effects of anxiety, depression, and stress and the buffering roles of social and spiritual resources.",
+            "results": [
+                  "كان للقلق والاكتئاب والضغط النفسي تأثير سلبي دال على جودة الحياة.",
+                  "خفف الترابط الاجتماعي العلاقة السلبية بين الضغط النفسي وجودة الحياة.",
+                  "خفف التدين العلاقة السلبية بين القلق وجودة الحياة، بينما لم تظهر كل أدوار التعديل الأخرى دلالة إحصائية."
+            ],
+            "recommendations": [
+                  "بناء اتحادات/مجموعات دعم طلابية لذوي الإعاقة وبرامج إرشاد أقران.",
+                  "تنفيذ ورش وأنشطة اجتماعية تزيد الشعور بالانتماء والاتصال الاجتماعي.",
+                  "توفير دعم نفسي متخصص للتعامل مع الاكتئاب والقلق والضغط النفسي في الجامعات."
+            ],
+            "source": "MDPI Sustainability",
+            "status": "ملخص ونتائج موثقة من صفحة الناشر"
+      },
+      {
+            "n": 8,
+            "year": 2023,
+            "month": "2023/10/2",
+            "title": "Evaluating the Role of University Disability Service Support, Family Support, and Friends’ Support in Predicting the Quality of Life among Disabled Students in Higher Education",
+            "journal": "Journal of Disability Research – King Salman Center for Disability Research",
+            "issn": "1658-9912",
+            "doi": "10.57197/JDR-2023-0035",
+            "rank": "Journal of Disability Research",
+            "category": "الدعم الاجتماعي وتقدير الذات البدني",
+            "type": "fit",
+            "fitness": true,
+            "ar": "يفحص البحث أدوار دعم خدمات ذوي الإعاقة بالجامعة، ودعم الأسرة، ودعم الأصدقاء في التنبؤ بجودة الحياة لدى الطلبة ذوي الإعاقة في التعليم العالي، مع اختبار تقدير الذات البدني كوسيط. اعتمدت الدراسة على بيانات كمية وتحليل PLS-SEM لتحديد المسارات المباشرة وغير المباشرة.",
+            "en": "The study evaluates the roles of university disability service support, family support, and friends’ support in predicting quality of life among students with disabilities in higher education, while testing physical self-esteem as a mediator. Quantitative data and PLS-SEM were used to examine direct and indirect pathways.",
+            "results": [
+                  "ارتبط دعم الجامعة، والأسرة، والأصدقاء إيجابيًا بتقدير الذات البدني وجودة الحياة.",
+                  "كان لتقدير الذات البدني أثر مباشر موجب في جودة الحياة.",
+                  "أكدت النتائج الدور الوسيط لتقدير الذات البدني في العلاقة بين مصادر الدعم وجودة الحياة."
+            ],
+            "recommendations": [
+                  "تعزيز شبكات الدعم الجامعي والأسري والاجتماعي المحيطة بالطلبة ذوي الإعاقة.",
+                  "تصميم برامج ترفع تقدير الذات البدني والصورة الجسمية الإيجابية.",
+                  "توظيف النشاط البدني والبرامج الرياضية الدامجة كمدخل لتحسين جودة الحياة."
+            ],
+            "source": "Journal of Disability Research / ResearchGate full text",
+            "status": "ملخص ونتائج موثقة من النص المنشور"
+      },
+      {
+            "n": 9,
+            "year": 2022,
+            "month": "2022/11/21",
+            "title": "Before and during the COVID-19 Pandemic, Physical Fitness Association with Mental Health among Higher Education Students: A Multi-Group Analysis Model",
+            "journal": "International Journal of Environmental Research and Public Health – MDPI",
+            "issn": "1660-4601",
+            "doi": "10.3390/ijerph192215393",
+            "rank": "Q1-WOS",
+            "category": "اللياقة البدنية والصحة النفسية",
+            "type": "fit",
+            "fitness": true,
+            "ar": "يقارن البحث العلاقة بين اللياقة البدنية والصحة النفسية لدى طلبة التعليم العالي قبل جائحة كوفيد-19 وأثناءها من خلال نموذج تحليل متعدد المجموعات. ركزت الدراسة على الاكتئاب والقلق والضغط النفسي بوصفها مؤشرات للصحة النفسية السلبية، واختبرت مدى اختلاف العلاقة مع اللياقة البدنية باختلاف مرحلة الجائحة.",
+            "en": "The study compares the association between physical fitness and mental health among higher education students before and during the COVID-19 pandemic using a multi-group analysis model. It focuses on depression, anxiety, and stress as negative mental health indicators and tests whether their association with physical fitness changed during the pandemic.",
+            "results": [
+                  "قبل الجائحة، ارتبطت اللياقة البدنية سلبًا وبصورة دالة بالاكتئاب والقلق والضغط النفسي.",
+                  "أثناء الجائحة، ظلت العلاقات سالبة لكنها لم تكن دالة إحصائيًا في النتائج المنشورة.",
+                  "أظهرت المقارنة ارتفاعًا في المؤشرات النفسية السلبية وانخفاضًا في مستويات اللياقة خلال فترة الجائحة."
+            ],
+            "recommendations": [
+                  "توفير مساحات وبرامج كافية لممارسة النشاط البدني في الجامعات.",
+                  "إدراج برامج كشف مبكر ووقاية للصحة النفسية مرتبطة بالنشاط البدني.",
+                  "بناء خطط طوارئ جامعية تحفظ فرص الحركة والنشاط البدني أثناء الأزمات."
+            ],
+            "source": "MDPI IJERPH",
+            "status": "ملخص ونتائج موثقة من صفحة الناشر"
+      },
+      {
+            "n": 10,
+            "year": 2022,
+            "month": "2022/10/17",
+            "title": "Physical Activities and Learning Experience of Higher Education Students: Mediating Role of Quality of Life and Physical Self-Esteem",
+            "journal": "International Journal of Environmental Research and Public Health – MDPI",
+            "issn": "1660-4601",
+            "doi": "10.3390/ijerph192013417",
+            "rank": "Q1-WOS",
+            "category": "النشاط البدني وتجربة التعلم",
+            "type": "fit",
+            "fitness": true,
+            "ar": "يحلل البحث أثر الأنشطة البدنية في تجربة التعلم لدى طلبة التعليم العالي، مع اختبار الدور الوسيط لكل من جودة الحياة وتقدير الذات البدني. استخدمت الدراسة نمذجة المعادلات البنائية على بيانات طلابية لبيان كيف تنتقل آثار النشاط البدني إلى التعلم عبر مسارات نفسية وجودية.",
+            "en": "The study analyzes the effect of physical activity on higher education students’ learning experience, while testing quality of life and physical self-esteem as mediators. Structural equation modeling was applied to student data to show how physical activity contributes to learning through psychological and quality-of-life pathways.",
+            "results": [
+                  "أثرت الأنشطة البدنية إيجابيًا في تجربة التعلم، وتقدير الذات البدني، وجودة الحياة.",
+                  "أثر تقدير الذات البدني وجودة الحياة إيجابيًا في تجربة التعلم.",
+                  "ثبتت الوساطة الجزئية لتقدير الذات البدني وجودة الحياة بين النشاط البدني وتجربة التعلم."
+            ],
+            "recommendations": [
+                  "دمج النشاط البدني متوسط الشدة في بيئة الجامعة كجزء من تحسين التعلم.",
+                  "تصميم أنشطة رياضية تعزز تقدير الذات البدني وجودة الحياة معًا.",
+                  "اعتبار النشاط البدني أداة تعليمية داعمة لا تقتصر على الجانب الصحي فقط."
+            ],
+            "source": "MDPI IJERPH",
+            "status": "ملخص ونتائج موثقة من صفحة الناشر"
+      },
+      {
+            "n": 11,
+            "year": 2026,
+            "month": "2026/4/15",
+            "title": "Anxiety, Physical Fitness and Fleet Management in Relation to Seafarers’ Well-Being and Performance during COVID-19",
+            "journal": "Scientific Reports – Nature Portfolio",
+            "issn": "2045-2322",
+            "doi": "10.1038/s41598-026-49401-6",
+            "rank": "Q1-WOS",
+            "category": "اللياقة البدنية والرفاه المهني",
+            "type": "fit",
+            "fitness": true,
+            "ar": "بطاقة قابلة للاستكمال: يوضح العنوان أن البحث يتناول القلق واللياقة البدنية وإدارة الأسطول وعلاقتها برفاهية البحارة وأدائهم أثناء جائحة كوفيد-19. لم يتم إدراج ملخص أصلي أو نتائج منشورة لأن صفحة DOI أو النص الأصلي لم تظهر في نتائج البحث العامة المتاحة وقت إعداد هذا العرض.",
+            "en": "Completion card: Based on the title, the paper addresses anxiety, physical fitness, and fleet management in relation to seafarers’ well-being and performance during COVID-19. No original abstract or published findings were inserted because the DOI page or reliable full record was not found in the available public search results at the time of updating this presentation.",
+            "results": [
+                  "غير متاح: يلزم تزويد ملف PDF أو رابط الناشر المؤكد لإدراج النتائج الأصلية."
+            ],
+            "recommendations": [
+                  "غير متاح: ستُستكمل التوصيات من الخاتمة/قسم التطبيقات بعد توافر النص الكامل أو صفحة الناشر."
+            ],
+            "source": "بيانات البيان العلمي + DOI غير متاح علنًا في نتائج البحث",
+            "status": "لم يُعثر على صفحة DOI/ملخص موثوق في نتائج البحث العامة وقت التحديث"
+      },
+      {
+            "n": 12,
+            "year": 2022,
+            "month": "2022/9",
+            "title": "دراسة مقارنة للمتغيرات البيوميكانيكية المؤثرة على أداء المرحلة التمهيدية لبعض مهارات المجموعة الثالثة على جهاز المتوازيين في الجمباز الفني (الموي–التيبليت–البهافزر)",
+            "journal": "مجلة تطبيقات علوم الرياضة – جامعة الإسكندرية، كلية التربية الرياضية للبنين بأبي قير",
+            "issn": "2357-0032",
+            "doi": "10.21608/jaar.2022.135897.1284",
+            "rank": "مجلة عربية محكمة",
+            "category": "الجمباز والتحليل البيوميكانيكي",
+            "type": "gym",
+            "fitness": true,
+            "ar": "يقارن البحث المتغيرات البيوميكانيكية المؤثرة في أداء المرحلة التمهيدية لمهارات الموي، والتيبليت، والبهافزر على جهاز المتوازيين في الجمباز الفني. اعتمدت الدراسة على لاعب من منتخب مصر للجمباز، نفذ أربع محاولات لكل مهارة، واختيرت أفضل محاولة للتحليل الحركي ثنائي الأبعاد عبر برنامج MaxTraq 2D لعشر لحظات فنية في المرحلة التمهيدية، بهدف استخراج المتغيرات المؤثرة ومقارنتها بين المهارات.",
+            "en": "The study compares biomechanical variables affecting the preparatory phase of selected third-group skills on the parallel bars in artistic gymnastics: Moy, Tippelt, and Bhavsar. One Egyptian national team gymnast performed four attempts for each skill, the best attempt was selected, and two-dimensional motion analysis using MaxTraq 2D was applied to ten key moments of the preparatory phase.",
+            "results": [
+                  "وجود تشابه في بعض المتغيرات الكينماتيكية في الوضع الابتدائي للمهارات الثلاث.",
+                  "ظهور اختلافات في المتغيرات أثناء هبوط اللاعب والمرجحة السفلى، مع اختلاف شكل الجسم بين المهارات.",
+                  "تباين القوة المبذولة من مفصل الرسغ بما يلائم متطلبات إتمام الجزء الرئيس من كل مهارة.",
+                  "تباين كمية الحركة بين المهارات الثلاث خلال المرحلة التمهيدية."
+            ],
+            "recommendations": [
+                  "استخدام القيم البيوميكانيكية المستخلصة كدليل تطبيقي للمدربين.",
+                  "تصميم برامج تدريب نوعية لكل مهارة وفق نتائج التحليل الحركي.",
+                  "توظيف برامج التحليل الحركي في التدريب لتفسير الأداء وتصحيح الأخطاء الفنية."
+            ],
+            "source": "PDF المرفق: JAAR_Volume 08_Issue 113_Pages 179-212، صفحة الملخص الإنجليزية ونتائج البحث.",
+            "status": "ملخص ونتائج موثقة من قاعدة عربية/صفحة المقال"
+      },
+      {
+            "n": 13,
+            "year": 2022,
+            "month": "2022/6",
+            "title": "تأثير التدريب العقلي في المناعة النفسية والأداء المهاري في مادة الجمباز لدى طلاب جامعة الملك فيصل بالمملكة العربية السعودية",
+            "journal": "مجلة تطبيقات علوم الرياضة – جامعة الإسكندرية، كلية التربية الرياضية للبنين بأبي قير",
+            "issn": "2357-0032",
+            "doi": "10.21608/jaar.2022.132103.1278",
+            "rank": "مجلة عربية محكمة",
+            "category": "الجمباز والتدريب العقلي",
+            "type": "gym",
+            "fitness": true,
+            "ar": "هدف البحث إلى بناء برنامج قائم على التدريب العقلي والتعرف إلى أثره في المناعة النفسية والأداء المهاري في مادة الجمباز لدى طلاب جامعة الملك فيصل بالمملكة العربية السعودية. تكونت العينة من 58 طالبًا من قسم التربية الرياضية، وقُسموا إلى مجموعتين متكافئتين تجريبية وضابطة، وطبقت أدوات قياس المناعة النفسية واختبار الأداء المهاري في الجمباز، ثم عولجت البيانات إحصائيًا باستخدام اختبار \"ت\" وحجم الأثر.",
+            "en": "The study aimed to construct a mental training program and examine its impact on psychological immunity and gymnastics skill performance among King Faisal University students. The sample consisted of 58 physical education students divided into equivalent experimental and control groups. Psychological immunity and gymnastics performance tests were applied, and data were analyzed using t-tests and effect size.",
+            "results": [
+                  "وجود فروق دالة إحصائيًا بين متوسطات درجات المجموعتين التجريبية والضابطة في مقياس المناعة النفسية لصالح المجموعة التجريبية.",
+                  "وجود فروق دالة في اختبار الأداء المهاري في الجمباز لصالح المجموعة التجريبية.",
+                  "أثبت البرنامج فاعليته في تحسين الجوانب النفسية المرتبطة بالتعلم المهاري وتنمية الأداء في الجمباز."
+            ],
+            "recommendations": [
+                  "توظيف البرنامج التدريبي المقترح داخل عملية تعلم مهارات الجمباز.",
+                  "دمج مهارات الاسترخاء، والتصور العقلي، وتركيز الانتباه ضمن وحدات التعلم المهاري.",
+                  "الاستفادة من التدريب العقلي كمدخل لتحسين المناعة النفسية والأداء المهاري لدى طلاب التربية الرياضية."
+            ],
+            "source": "PDF المرفق: JAAR_Volume 08_Issue 112_Pages 147-164، صفحة الملخص العربي والإنجليزي.",
+            "status": "ملخص ونتائج موثقة من قاعدة عربية/صفحة المقال"
+      },
+      {
+            "n": 14,
+            "year": 2025,
+            "month": "2025/9",
+            "title": "تأثير إضافة تدريبات التوازن للبليومتركس بالطريقة التصادمية في تطوير الأداء لقدرات سرعة القوة والتوازن لناشئي الألعاب الجماعية تحت 16 سنة",
+            "journal": "مجلة تطبيقات علوم الرياضة – جامعة الإسكندرية، كلية التربية الرياضية للبنين بأبي قير",
+            "issn": "2357-0067",
+            "doi": "10.21608/jaar.2025.429129.1695",
+            "rank": "مجلة عربية محكمة",
+            "category": "اللياقة البدنية والتدريب الرياضي",
+            "type": "fit",
+            "fitness": true,
+            "ar": "تأتي الدراسة كمحاولة علمية لتقرير مدى أهمية تضمين التوازن في برنامج البليومتركس بالطريقة التصادمية كاستراتيجية تدريبية فعالة وآمنة لإعداد ناشئي الألعاب الجماعية. تكونت العينة من 40 ناشئًا سعوديًا تحت 16 سنة في كرة القدم وكرة السلة وكرة اليد، وقُسموا إلى مجموعتين تجريبيتين: الأولى طبقت جرعة تدريب توازن تمهيدية قبل البليومتركس بالطريقة التصادمية، والثانية طبقت البليومتركس بالطريقة التصادمية منفردًا لمدة 8 أسابيع. وقيست قدرات سرعة القوة والتوازن باستخدام اختبارات Just Jump وSprint Bound Index وAnaerobic Step وFlying 30m وQuick Feet وIllinois Agility وY-Balance.",
+            "en": "The study examined whether including balance training in a shock-method plyometrics program provides an effective and safe training strategy for conditioning U16 team-sport players. Forty Saudi male players from football, basketball, and handball were divided into two equivalent experimental groups: one performed a preliminary balance dose before shock-method plyometrics, while the other performed the same plyometrics program alone for eight weeks. Speed-strength and balance were monitored using Just Jump, Sprint Bound Index, Anaerobic Step, Flying 30 m, Quick Feet, Illinois Agility, and Y-Balance tests.",
+            "results": [
+                  "كانت نسب التغير ودلالات الفروق قبل/بعد التجربة إيجابية لصالح المجموعة التي أضافت تدريب التوازن كتمهيد للبليومتركس التصادمي.",
+                  "أظهر الدمج بين التوازن والبليومتركس بالطريقة التصادمية فاعلية أعلى من تطبيق البليومتركس منفردًا في أغلب مؤشرات سرعة القوة والتوازن.",
+                  "ارتبط تطور التوازن الديناميكي بتحسن الرشاقة وتغيير الاتجاه وفق اختبار Illinois Agility.",
+                  "لم يظهر لإضافة التوازن أثر جوهري إضافي في أقصى قدرة لاهوائية كما قيست باختبار Adams Step Test."
+            ],
+            "recommendations": [
+                  "ترشيح البليومتركس بالطريقة التصادمية في برامج الإعداد للناشئين بشرط ضبط حمل التدريب وفق خصائص النمو.",
+                  "اعتماد الدمج بين تدريب التوازن والبليومتركس التصادمي كاستراتيجية فعالة وآمنة لتطوير سرعة القوة والتوازن في الألعاب الجماعية.",
+                  "تقديم جرعة التوازن بصورة متدرجة كتمهيد عصبي-عضلي قبل التدريبات عالية الشدة.",
+                  "التركيز على تقليل زمن الاتصال بالأرض واستخدام أسطح ثابتة للحد من مخاطر الإصابة وتحسين كفاءة دورة الإطالة والتقصير.",
+                  "الاسترشاد بأساليب القياس المستخدمة في الدراسة لمراقبة تطور قدرات سرعة القوة والتوازن."
+            ],
+            "source": "PDF المرفق: JAAR_Volume 011_Issue 125_Pages 32-85، صفحات الملخص والاستنتاجات والتوصيات.",
+            "status": "تم تأكيد العنوان والـ DOI، ولم يظهر ملخص أصلي متاح علنًا"
+      },
+      {
+            "n": 15,
+            "year": 2026,
+            "month": "2026/1",
+            "title": "تأثير برنامج للإعداد البدني الخاص القائم على القدرات الحس حركية والتصور العقلي في تطوير ديناميكية الأداء المهاري للحركات الأرضية للمبتدئين الكبار في الجمباز",
+            "journal": "مجلة علوم الرياضة – كلية علوم الرياضة، جامعة المنيا",
+            "issn": "2735-3079",
+            "doi": "10.21608/SSJ.2026.500944",
+            "rank": "مجلة عربية محكمة",
+            "category": "الإعداد البدني الخاص والجمباز",
+            "type": "gym",
+            "fitness": true,
+            "ar": "يعالج البحث تطوير ديناميكية الأداء المهاري للحركات الأرضية لدى المبتدئين الكبار في الجمباز من خلال برنامج إعداد بدني خاص قائم على القدرات الحس حركية والتصور العقلي. ينطلق البحث من أن الجمباز يتطلب مستوى عاليًا من الإعداد البدني الخاص، والتوافق بين الجهازين العصبي والعضلي، والقدرة على بناء صورة ذهنية دقيقة للحركة قبل تنفيذها، بما يدعم التحكم الجسمي، والتوقيت، والتوازن، والانسيابية الحركية.",
+            "en": "The study addresses the development of floor-exercise skill-performance dynamics among adult beginners in gymnastics through a special physical preparation program based on kinesthetic abilities and mental imagery. It is grounded in the premise that gymnastics requires high levels of specific physical preparation, neuromuscular coordination, and accurate mental representation of movement before execution, supporting body control, timing, balance, and movement fluency.",
+            "results": [
+                  "تحسنت القدرات الحس حركية بين القياسين القبلي والبعدي لدى المجموعتين، مع تفوق واضح للمجموعة التجريبية في القياس البعدي.",
+                  "أظهرت القياسات القبلية والبينية والبعدية تطورًا متدرجًا في ديناميكية أداء مهارات الجمباز لصالح القياس البعدي، وخاصة لدى المجموعة التجريبية.",
+                  "تحسنت أبعاد التصور العقلي مثل التصور البصري والسمعي والحس حركي والتحكم في الصورة والتصور الانفعالي، مع تفوق القياس البعدي.",
+                  "أثبتت النتائج أن الدمج بين الإعداد البدني، والقدرات الحس حركية، والتصور العقلي يسهم في رفع جودة الأداء المهاري للحركات الأرضية."
+            ],
+            "recommendations": [
+                  "تطبيق البرامج التدريبية التي تدمج بين التدريب البدني والحس حركي والتصور العقلي في إعداد لاعبي الجمباز.",
+                  "تنمية مهارات التصور العقلي لدى الرياضيين عبر تدريبات منهجية تشمل الأبعاد البصرية والسمعية والحسية الحركية والانفعالية.",
+                  "إدراج اختبارات القياس الحس حركي ضمن التقويم الدوري للرياضيين.",
+                  "التركيز على تقليل التوتر العضلي والانفعالي من خلال الاسترخاء والتنفس العميق وربطها بالتدريب العقلي.",
+                  "تعميم البرنامج المقترح على فئات عمرية ومستويات خبرة متنوعة والتحقق من فاعليته.",
+                  "إعداد مناهج تعليمية لمدربي الجمباز تربط بين الإحساس الحركي والتحكم الانفعالي والتصور العقلي."
+            ],
+            "source": "PDF المرفق: 8 (2).pdf، صفحات المقدمة والاستنتاجات والتوصيات.",
+            "status": "لم يُعثر على ملخص أصلي موثوق في نتائج البحث العامة وقت التحديث"
+      },
+      {
+            "n": 16,
+            "year": 2026,
+            "month": "2026/3",
+            "title": "النشاط البدني والأمراض المزمنة وعلاقتهما بجودة الكفاءة الأدائية المدركة في الحياة اليومية والعمل لدى سكان مدينة الرياض",
+            "journal": "مجلة علوم الرياضة – كلية علوم الرياضة، جامعة المنيا",
+            "issn": "2735-3079",
+            "doi": "",
+            "rank": "مجلة عربية محكمة",
+            "category": "النشاط البدني والصحة الوظيفية",
+            "type": "fit",
+            "fitness": true,
+            "ar": "بطاقة قابلة للاستكمال: يتناول العنوان العلاقة بين النشاط البدني والأمراض المزمنة وجودة الكفاءة الأدائية المدركة في الحياة اليومية والعمل لدى سكان مدينة الرياض. لم يُدرج ملخص أصلي أو نتائج منشورة لأن البيان لا يتضمن DOI ولم تظهر صفحة مقال مؤكدة بالعنوان في نتائج البحث العامة المتاحة.",
+            "en": "Completion card: The title addresses the relationship of physical activity and chronic diseases with perceived performance competence in daily life and work among residents of Riyadh. No original abstract or published findings were inserted because the statement does not include a DOI and no confirmed article page was found in the public search results accessed.",
+            "results": [
+                  "غير متاح: يلزم DOI أو PDF المقال أو رابط المجلة لإدراج النتائج الأصلية."
+            ],
+            "recommendations": [
+                  "غير متاح: تُستكمل من النص الكامل بعد تزويد الرابط أو الملف."
+            ],
+            "source": "بيانات البيان العلمي فقط",
+            "status": "لا يوجد DOI في البيان، ولم تظهر صفحة مقال مؤكدة بالعنوان وقت البحث"
+      }
+];
+    const topicData = [
+      {
+            "name": "اللياقة البدنية والنشاط البدني",
+            "count": 11,
+            "color": "var(--green)"
+      },
+      {
+            "name": "جودة الحياة والصحة النفسية",
+            "count": 8,
+            "color": "var(--cyan)"
+      },
+      {
+            "name": "ذوو الإعاقة والدعم الجامعي",
+            "count": 2,
+            "color": "var(--pink)"
+      },
+      {
+            "name": "الجمباز والبيوميكانيك والتدريب",
+            "count": 4,
+            "color": "var(--gold)"
+      },
+      {
+            "name": "التقنية والاستدامة والتحليل الببليومتري",
+            "count": 2,
+            "color": "var(--violet)"
+      }
+];
+    const cards = document.getElementById('cards'), stats = document.getElementById('stats'), search = document.getElementById('search'), cat = document.getElementById('cat'), year = document.getElementById('year'), rank = document.getElementById('rank'), countText = document.getElementById('countText');
+    const unique = (arr)=> [...new Set(arr)].sort((a,b)=> String(b).localeCompare(String(a),'ar'));
+    function init(){
+      stats.innerHTML = [
+        ['16','بحثًا في ملف الترقية'],
+        [papers.filter(p=>p.fitness).length,'أبحاث مرتبطة مباشرة باللياقة'],
+        [papers.filter(p=>p.rank.includes('Q1')).length,'Q1-WOS'],
+        [unique(papers.map(p=>p.year)).length,'سنوات نشر']
+      ].map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+      unique(papers.map(p=>p.category)).reverse().forEach(v=> cat.insertAdjacentHTML('beforeend',`<option value="${v}">${v}</option>`));
+      unique(papers.map(p=>p.year)).forEach(v=> year.insertAdjacentHTML('beforeend',`<option value="${v}">${v}</option>`));
+      unique(papers.map(p=>p.rank)).reverse().forEach(v=> rank.insertAdjacentHTML('beforeend',`<option value="${v}">${v}</option>`));
+      document.getElementById('topicBars').innerHTML = topicData.map(t=>`<div class="barBox"><div class="barMeta"><strong>${t.name}</strong><b>${t.count} بحث</b></div><div class="bar"><i style="width:${Math.round((t.count/16)*100)}%;background:${t.color}"></i></div></div>`).join('');
+      buildTimeline(); render();
+    }
+    function paperClass(p){return p.type==='fit'?'fit':p.type==='gym'?'gym':p.type==='tech'?'tech':''}
+    function doiLink(p){return p.doi?`<a class="doi" href="https://doi.org/${p.doi}" target="_blank" rel="noopener">DOI: ${p.doi}</a>`:'<span>DOI: غير مذكور</span>'}
+    function listItems(arr){return (arr||[]).map(x=>`<li>${x}</li>`).join('') || '<li>غير متاح في البيانات الحالية.</li>'}
+    function card(p){return `<article class="paper ${paperClass(p)}"><div class="meta"><span class="pill">#${p.n}</span><span class="pill">${p.month}</span><span class="pill rank">${p.rank}</span><span class="pill">${p.category}</span>${p.fitness?'<span class="pill core">لياقة بدنية / جمباز</span>':''}</div><h3>${p.title}</h3><div class="meta"><span class="pill">${p.journal}</span><span class="pill">ISSN: ${p.issn || '—'}</span></div><div class="dropStack"><details class="abstractDrop"><summary>الملخص العربي</summary><div class="summary"><p>${p.ar}</p></div></details><details class="abstractDrop"><summary dir="ltr">English Summary</summary><div class="summary" dir="ltr"><p>${p.en}</p></div></details><details class="abstractDrop"><summary>أبرز النتائج</summary><div class="summary"><ul>${listItems(p.results)}</ul></div></details><details class="abstractDrop"><summary>التوصيات / التطبيقات</summary><div class="summary"><ul>${listItems(p.recommendations)}</ul></div></details><details class="abstractDrop"><summary>مصدر الملخص داخل العرض</summary><div class="summary sourceBox"><b>المصدر:</b> ${p.source || 'بيان الإنتاج العلمي / DOI.'}<br><b>حالة التوثيق:</b> ${p.status || 'مدرج للمراجعة.'}</div></details></div><div class="paperFooter">${doiLink(p)}<span>${p.fitness?'تخصص محوري':'محور مساند'}</span></div></article>`}
+    function render(){
+      const q = search.value.trim().toLowerCase();
+      const filtered = papers.filter(p=>{
+        const hay = [p.title,p.journal,p.issn,p.doi,p.category,p.rank,p.ar,p.en,(p.results||[]).join(' '),(p.recommendations||[]).join(' '),p.source].join(' ').toLowerCase();
+        return (!q || hay.includes(q)) && (cat.value==='all'||p.category===cat.value) && (year.value==='all'||String(p.year)===year.value) && (rank.value==='all'||p.rank===rank.value);
+      });
+      cards.innerHTML = filtered.map(card).join('') || '<div class="note">لا توجد نتائج مطابقة للتصفية الحالية.</div>';
+      countText.textContent = `المعروض الآن: ${filtered.length} من ${papers.length} بحث`;
+    }
+    function buildTimeline(){
+      const byYear = {};
+      papers.forEach(p=>{(byYear[p.year] ||= []).push(p)});
+      const html = Object.keys(byYear).sort((a,b)=>b-a).map(y=>`<div class="yearRow"><div class="yearBadge">${y}</div><div class="yearTrack">${byYear[y].map(p=>`<div class="yearChip" title="${p.title}" style="background:${p.fitness?'rgba(6,214,160,.22)':p.type==='gym'?'rgba(255,209,102,.20)':p.type==='tech'?'rgba(155,93,229,.22)':'rgba(76,201,240,.20)'}">${p.n}</div>`).join('')}</div></div>`).join('');
+      document.getElementById('timelineRows').innerHTML = html;
+    }
+    [search,cat,year,rank].forEach(el=>el.addEventListener('input',render));
+    document.getElementById('langBtn').addEventListener('click',()=>{
+      const on = document.body.classList.toggle('enMode');
+      document.documentElement.dir = on ? 'ltr' : 'rtl';
+      document.documentElement.lang = on ? 'en' : 'ar';
+    });
+
+    let allOpen = false;
+    document.getElementById('toggleDetails').addEventListener('click',()=>{
+      allOpen = !allOpen;
+      document.querySelectorAll('.abstractDrop').forEach(d=> d.open = allOpen);
+      document.getElementById('toggleDetails').textContent = allOpen ? 'إغلاق الملخصات' : 'فتح الملخصات';
+    });
+    let printOpened = [];
+    window.addEventListener('beforeprint',()=>{
+      printOpened = [...document.querySelectorAll('.abstractDrop')].filter(d=>d.open);
+      document.querySelectorAll('.abstractDrop').forEach(d=> d.open = true);
+    });
+    window.addEventListener('afterprint',()=>{
+      document.querySelectorAll('.abstractDrop').forEach(d=> d.open = false);
+      printOpened.forEach(d=> d.open = true);
+    });
+    init();
+  </script>
+</body>
+</html>
